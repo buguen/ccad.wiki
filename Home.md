@@ -1,6 +1,6 @@
 # Assembly 
 
-+ An Assembly object is a Graph. 
++ An Assembly object is a Graph. (It should derive from a Graph class) 
 + The nodes of an Assembly contains : 
     + A reference either to 
        + a reference to a Part (refering to a python file for generating the part ) 

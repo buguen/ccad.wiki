@@ -12,10 +12,9 @@
     + A translation quaternion
 
   
-
-     >>> A = Assembly(name='TechnicalProject')
-     >>> A.add_node(name='Wheel',reference='123_45_345.py',qr=(0,1,0,0),qt=(0,0,0,0))
-     >>> A.add_node(name='Frame',reference='456_34_234.stp',qr=(0,1,0,0),qt=(0,100,0,0))
-     >>> A.add_node(name='Cluster',reference='cluster_graph.gml',qr=(0,1,0,0),qt=(0,0,0,100))
+    A = Assembly(name='TechnicalProject')
+    A.add_node(name='Wheel',reference='123_45_345.py',qr=(0,1,0,0),qt=(0,0,0,0))
+    A.add_node(name='Frame',reference='456_34_234.stp',qr=(0,1,0,0),qt=(0,100,0,0))
+    A.add_node(name='Cluster',reference='cluster_graph.gml',qr=(0,1,0,0),qt=(0,0,0,100))
      
 
